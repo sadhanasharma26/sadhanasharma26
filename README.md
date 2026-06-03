@@ -22,9 +22,8 @@
 
 ### 👩‍💻 About Me
 - 🎓 B.Tech in Robotics & Automation (Hons. in Aerial Robotics & Drone Tech.) — Symbiosis Institute of Technology, Pune
-- 💼 AI & Computer Vision Engineer — C4i4 Lab (Pune)
-- 🔬 Former AI/ML Research Intern — Symbiosis Center for Applied AI (Dassault Systèmes)
-- 🤖 Focus: Computer Vision, Deep Learning, Optimization for real-world systems
+- 💼 AI Research Engineer - Aeron Systems
+
 
 ---
 
