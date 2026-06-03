@@ -5,7 +5,7 @@
   </h1>
 
   <div align="center">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=700&lines=AI+%26+Computer+Vision+Engineer;Deep+Learning+%7C+Computer+Vision+%7C+Optimization;Robotics+%26+Automation;Always+learning+and+building+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=700&lines=AI+Research+Engineer;Deep+Learning+%7C+Computer+Vision+%7C+Optimization;Robotics+%26+Automation;Always+learning+and+building+%F0%9F%9A%80" alt="Typing SVG" />
   </div>
 
   <div id="badges">
