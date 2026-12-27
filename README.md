@@ -9,11 +9,14 @@
   </div>
 
   <div id="badges">
+    <a href="https://sadhanasharma.dev">
+      <img src="https://img.shields.io/badge/Portfolio-FFB11F?style=for-the-badge" alt="Portfolio" />
+    </a>
     <a href="https://www.linkedin.com/in/sadhana-sharma-/">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="mailto:sadhanasharma0026@gmail.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <a href="mailto:hello@sadhanasharma.dev">
+      <img src="https://img.shields.io/badge/Email-5E2A49?style=for-the-badge" alt="Email" />
     </a>
   </div>
 </div>
